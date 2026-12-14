@@ -1,0 +1,11 @@
+{
+  "name": "feishu-local",
+  "owner": { "name": "local" },
+  "plugins": [
+    {
+      "name": "feishu",
+      "source": "./plugins/feishu",
+      "description": "Feishu / Lark channel for Claude Code"
+    }
+  ]
+}
